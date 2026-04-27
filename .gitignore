@@ -1,0 +1,41 @@
+# Dependencias
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Variables de entorno (contienen secretos)
+backend/.env
+
+# Logs
+backend/logs/
+*.log
+
+# Uploads locales
+backend/uploads/
+
+# Build del frontend
+frontend/dist/
+
+# SQLite (BD migrada a Supabase)
+backend/prisma/dev.db
+
+# Archivos con credenciales
+NOSOTROS.md
+
+# Docs generados automáticamente
+doc/
+doc-filelist.js
+doc-script.js
+doc-style.css
+
+# Supabase JS SDK instalado en raíz por error (no se usa en este proyecto)
+package.json
+package-lock.json
+
+# OS
+.DS_Store
+
+# ─── DocuSign (no activado todavía) ──────────────────────────────────────
+backend/docusign-private.key
+backend/uploads/signed/*
+!backend/uploads/signed/.gitkeep
